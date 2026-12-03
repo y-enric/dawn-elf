@@ -1,0 +1,21 @@
+/* data-motion 속성만 붙이면 동작합니다. */
+.motion-ready [data-motion] {
+  opacity: 0;
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1);
+  transition-delay: var(--delay, 0ms);
+}
+.motion-ready [data-motion="up"] { transform: translateY(40px); }
+.motion-ready [data-motion="left"] { transform: translateX(-40px); }
+.motion-ready [data-motion="right"] { transform: translateX(40px); }
+.motion-ready [data-motion="zoom"] { transform: scale(.9); }
+.motion-ready [data-motion].is-visible { opacity: 1; transform: none; }
+
+[data-float] { animation: float 6s ease-in-out infinite; }
+@keyframes float { 50% { translate: 0 -14px; } }
+
+[data-tilt] { transition: rotate .2s ease; }
+[data-parallax] { will-change: translate; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-float] { animation: none; }
+}

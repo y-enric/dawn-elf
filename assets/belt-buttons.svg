@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34">
+<filter id="g" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .9 0 0 0 -.3" result="s"/><feComposite in="s" in2="SourceAlpha" operator="in" result="c"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="c"/></feMerge></filter>
+<g filter="url(#g)">
+<path fill="#2f4a33" d="M0 4L11 2L23 5L37 2L52 4L66 2L79 5L92 3L104 4V34H0Z"/>
+<circle cx="26" cy="19" r="12.5" fill="#d9a441"/>
+<circle cx="78" cy="19" r="11" fill="#a8322c"/>
+</g>
+<circle cx="26" cy="19" r="9" fill="none" stroke="#8d6420" stroke-width="1.5"/>
+<circle cx="78" cy="19" r="7.5" fill="none" stroke="#6d1c19" stroke-width="1.5"/>
+<g fill="#3a2414"><circle cx="23" cy="16" r="1.8"/><circle cx="29" cy="16" r="1.8"/><circle cx="23" cy="22" r="1.8"/><circle cx="29" cy="22" r="1.8"/><circle cx="75" cy="19" r="1.8"/><circle cx="81" cy="19" r="1.8"/></g>
+<path d="M23 16L29 22M29 16L23 22M75 19H81" stroke="#f3e3c7" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

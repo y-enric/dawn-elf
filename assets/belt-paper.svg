@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="44" viewBox="0 0 104 44">
+<filter id="g" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .35  0 0 0 0 .2  0 0 0 0 .08  .9 0 0 0 -.28" result="s"/><feComposite in="s" in2="SourceAlpha" operator="in" result="c"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="c"/></feMerge></filter>
+<g filter="url(#g)">
+<path fill="#c99a63" d="M0 5L9 3L17 5L28 2L39 4L52 3L63 5L74 2L86 4L95 3L104 5V39L94 41L83 39L70 42L58 40L47 42L35 39L24 41L12 40L0 39Z"/>
+</g>
+<path d="M25 7L27 18L24 27L26 37M77 7L75 17L78 28L76 37" fill="none" stroke="#8a6038" stroke-width="1.6" opacity=".7"/>
+<path d="M28 8L30 18L27 27L29 36M80 8L78 17L81 28L79 36" fill="none" stroke="#f1d6a8" stroke-width="1.4" opacity=".7"/>
+<path d="M3 11H16M29 11H42M55 11H68M81 11H94M3 33H16M29 33H42M55 33H68M81 33H94" stroke="#a8322c" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
