@@ -3,6 +3,7 @@
 (() => {
   // [한국어, 영어, 중국어]
   const T = [
+    ['오늘은 당신도 키 15cm 신입이에요. ', 'Tonight you are a 15cm rookie too. ', '今晚你也是身高15厘米的新人。'], ['오늘은 당신도 키 15cm 신입이에요.', 'Tonight you are a 15cm rookie too.', '今晚你也是身高15厘米的新人。'], ['저랑 같이 포장해요!', 'Wrap with me!', '和我一起包装吧！'],
     ['화면을 옆으로 밀어 보세요.', 'Slide the view sideways.', '左右滑动画面看看。'], ['화면을 옆으로 밀어 보세요. ', 'Slide the view sideways. ', '左右滑动画面看看。'], ['반짝이는 점을 누르면 제가 살짝 알려드릴게요.', 'Tap a sparkling dot and I will whisper about it.', '点一下闪闪的圆点，我悄悄告诉你。'],
     ['이미지로 저장', 'Save as image', '保存为图片'], ['엽서 저장', 'Save postcard', '保存明信片'], ['저장하기', 'Save', '保存'], ['닫기', 'Close', '关闭'], ['저장할 엽서', 'Postcard to save', '待保存的明信片'],
     ['이미지를 만들지 못했어요. 다시 눌러 주세요.', 'Could not make the image. Please try again.', '图片生成失败，请再点一次。'],
