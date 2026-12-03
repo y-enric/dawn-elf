@@ -3,6 +3,7 @@
 (() => {
   // [한국어, 영어, 중국어]
   const T = [
+    ['화면을 옆으로 밀어 보세요.', 'Slide the view sideways.', '左右滑动画面看看。'], ['화면을 옆으로 밀어 보세요. ', 'Slide the view sideways. ', '左右滑动画面看看。'], ['반짝이는 점을 누르면 제가 살짝 알려드릴게요.', 'Tap a sparkling dot and I will whisper about it.', '点一下闪闪的圆点，我悄悄告诉你。'],
     ['이미지로 저장', 'Save as image', '保存为图片'], ['엽서 저장', 'Save postcard', '保存明信片'], ['저장하기', 'Save', '保存'], ['닫기', 'Close', '关闭'], ['저장할 엽서', 'Postcard to save', '待保存的明信片'],
     ['이미지를 만들지 못했어요. 다시 눌러 주세요.', 'Could not make the image. Please try again.', '图片生成失败，请再点一次。'],
     ['가상 브랜드 · AI 이미지 · 실제로는 쓸 수 없는 예시 교환권', 'Fictional brand · AI images · Sample coupon, not redeemable', '虚构品牌 · AI图片 · 示例兑换券，实际不可使用'],
